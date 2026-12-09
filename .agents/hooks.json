@@ -1,0 +1,16 @@
+{
+  "compilar-solid-java": {
+    "PostToolUse": [
+      {
+        "matcher": "edit_file|write_file",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "powershell -NoProfile -Command \"javac -d out src/*.java; if ($LASTEXITCODE -eq 0) { Write-Host '[Hook OK] Proyecto SOLID compilado sin errores.' }\"",
+            "timeout": 15
+          }
+        ]
+      }
+    ]
+  }
+}

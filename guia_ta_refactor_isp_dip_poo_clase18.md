@@ -27,4 +27,4 @@ Completa la tabla identificando cada problema y su solución limpia:
 ## 2. Diseño Sencillo de un Hook en Java vs en Agente de IA
 
 1. **En Java (`PedidoHook`):** Si mañana quieres agregar un nuevo aviso automático al confirmar un pedido (por ejemplo, sumar puntos de fidelidad sin modificar `GestorPedidos` ni `ProcesadorConHook`), ¿qué principios SOLID se están cumpliendo al usar `PedidoHook`?
-2. **En Agentes de IA (`.agents/hooks/hooks.json`):** Revisa el ejemplo incluido en el repositorio base. Explica en 2 líneas qué hace un Hook cuando ocurre el evento `after_edit` sobre archivos `src/*.java`.
+2. **En Agentes de IA (`.agents/hooks.json`):** Revisa el archivo real incluido en el repositorio base. Explica en 2 líneas qué hace el Hook cuando ocurre el evento `PostToolUse` después de usar `edit_file` o `write_file`.

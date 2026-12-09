@@ -10,7 +10,7 @@
 ## 1. Contenido del Repositorio
 
 - `guia_ta_refactor_isp_dip_poo_clase18.md`: **Guía de Trabajo Autónomo (TA)** para analizar `ServicioMonolitico.java` y diseñar un Hook básico.
-- `.agents/hooks/hooks.json`: **Ejemplo práctico de Hooks en agentes de IA** conectado con compilación automática tras editar clases SOLID.
+- `.agents/hooks.json`: **Hook real ejecutable en agentes de IA** (`PostToolUse`) para compilar automáticamente tras editar clases SOLID.
 - `src/ServicioMonolitico.java`: clase de referencia con fallas de diseño para análisis TA.
 - `src/MetodoEnvio.java`, `src/EnvioTerrestre.java`, `src/CanalNotificacion.java`, `src/EnviadorCorreo.java`, `src/EnviadorSms.java`, `src/PedidoHook.java`: contratos base ya listos.
 - `src/EnvioRetiroTienda.java`: **`TODO 1`** (LSP — sustitución segura con tarifa `0.00`).
