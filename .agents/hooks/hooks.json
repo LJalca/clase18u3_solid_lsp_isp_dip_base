@@ -1,0 +1,16 @@
+{
+  "hooks": [
+    {
+      "evento": "after_edit",
+      "patron": "src/*.java",
+      "accion": "javac -d out src/*.java",
+      "descripcion": "Compila automaticamente tras editar clases SOLID para verificar que no haya errores."
+    },
+    {
+      "evento": "before_command",
+      "condicion": "borrar carpeta protegida",
+      "accion": "bloquear",
+      "descripcion": "Evita modificar o eliminar clases ya dictadas de semanas anteriores."
+    }
+  ]
+}
