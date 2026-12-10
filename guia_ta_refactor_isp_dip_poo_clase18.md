@@ -1,14 +1,14 @@
-# Guía de Trabajo Autónomo (TA — 1.0h) — Sesión 18 (Unidad 3)
+﻿# Guía de Trabajo Autónomo (TA — 1.0h) — Sesión 18 (Unidad 3)
 
 **Asignatura:** Programación Orientada a Objetos (`CDS-0201`)  
 **Docente:** Ing. Luiggi Alexander Jalca Saltos  
 **Fecha de Sesión:** Miércoles `09/12/2026`  
-**Tema:** Diagnóstico y refactorización de dependencias rígidas aplicando LSP, ISP, DIP y Hooks básicos
+**Tema:** Diagnóstico y refactorización de dependencias rígidas aplicando LSP, ISP y DIP, y el hook de agente del ejemplo
 
 ---
 
 ## Objetivo
-Analizar `src/ServicioMonolitico.java` dentro del repositorio base para identificar dónde rompe **LSP**, **ISP** y **DIP**, y comprender cómo un **Hook** se integra usando interfaces limpias.
+Analizar `src/ServicioMonolitico.java` dentro del repositorio base para identificar dónde rompe **LSP**, **ISP** y **DIP**, y explicar el hook de agente del ejemplo de aula.
 
 ---
 
@@ -24,7 +24,9 @@ Completa la tabla identificando cada problema y su solución limpia:
 
 ---
 
-## 2. Diseño Sencillo de un Hook en Java vs en Agente de IA
+## 2. Hook de agente del ejemplo de aula
 
-1. **En Java (`PedidoHook`):** Si mañana quieres agregar un nuevo aviso automático al confirmar un pedido (por ejemplo, sumar puntos de fidelidad sin modificar `GestorPedidos` ni `ProcesadorConHook`), ¿qué principios SOLID se están cumpliendo al usar `PedidoHook`?
-2. **En Agentes de IA (`.agents/hooks.json`):** Revisa el archivo real incluido en el repositorio base. Explica en 2 líneas qué hace el Hook cuando ocurre el evento `PostToolUse` después de usar `edit_file` o `write_file`.
+El ejemplo es la carpeta `clase18u3_ejemplo_lsp_isp_dip`. Antes de que el agente escriba o edite un `.java`, corre `punto-y-coma.py`.
+
+1. ¿En qué momento corre ese hook y qué herramientas lo disparan en Antigravity y en Cursor?
+2. Si el texto nuevo trae una línea de código sin `;`, ¿qué ocurre con el archivo? Mencione también un caso que el hook deja pasar.

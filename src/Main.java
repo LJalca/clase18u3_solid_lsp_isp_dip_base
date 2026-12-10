@@ -6,13 +6,7 @@ public class Main {
         GestorPedidos gestorCorreo = new GestorPedidos(new NotificadorEmail());
         GestorPedidos gestorSms = new GestorPedidos(new NotificadorSms());
 
-        ProcesadorConHook procesador = new ProcesadorConHook();
-        procesador.registrarHook(codigo -> System.out.println("  [Hook] Auditoria registrada para " + codigo));
-
-        String res1 = gestorCorreo.confirmar("PED-101", terrestre, 4.0);
-        procesador.procesar("PED-101", res1);
-
-        String res2 = gestorSms.confirmar("PED-102", retiro, 4.0);
-        procesador.procesar("PED-102", res2);
+        System.out.println(gestorCorreo.confirmar("PED-101", terrestre, 4.0));
+        System.out.println(gestorSms.confirmar("PED-102", retiro, 4.0));
     }
 }
